@@ -1,0 +1,19 @@
+PROJECT NAME:
+Library Management System
+
+OBJECTIVE:
+To develop a Library Management System that efficiently manages books and borrowing operations.
+
+TOOLS USED:
+- Dev C++
+- C++
+
+FEATURES:
+1. Add Book
+2. Display Books
+3. Search Book
+4. Issue Book
+5. Return Book
+
+OUTCOME:
+The application successfully manages library records and supports book issue, return, and search operations.
